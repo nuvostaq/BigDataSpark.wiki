@@ -1,1 +1,1 @@
-Welcome to the BigDataSpark wiki!
+Welcome to the BigDataSpark sample wiki!
