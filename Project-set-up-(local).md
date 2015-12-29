@@ -27,10 +27,10 @@ The sample project uses [Scala](http://scala-lang.org/) as its programming langu
 ```$SPARKHOME/bin/spark-submit --class com.nuvostaq.bigdataspark.BusDataDriver target/scala-2.10/BigDataSpark-assembly-0.1.0.jar src/test/resources/BusRoute.16784.21.5.gz src/test/resources/localweather.16786.4.0.gz src/test/resources/BusActivity.16785.8.0.gz /tmp/sparkout```
     * Make sure spark-submit is either on the path or invoked with the full path
     * Note that the output directories (directory names build from the last entry) must not exist
-* Among the debugging messages, there should be the lines:
+* Among the debugging messages, there should be the following lines:
 ````
 # route entries = 2
 # weather entries = 1
 # bus activity entries = 115
 ```
-* The results will be stored in /tmp/sparkout.sparkout.buses/ (and sparkout.routes and sparkout.weather) as part-*
+* The results will be stored in ```/tmp/sparkout.sparkout.buses/``` (and ```**/sparkout.routes/ and **/sparkout.weather/```) as part-*
