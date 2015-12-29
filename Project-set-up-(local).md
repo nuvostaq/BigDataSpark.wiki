@@ -33,4 +33,4 @@ The sample project uses [Scala](http://scala-lang.org/) as its programming langu
 # weather entries = 1
 # bus activity entries = 115
 ```
-* The results will be stored in ```/tmp/sparkout.sparkout.buses/``` (and ```**/sparkout.routes/ and **/sparkout.weather/```) as part-*
+* The results will be stored in ```/tmp/sparkout.buses/``` (and ```**/sparkout.routes/ and **/sparkout.weather/```) as part-*
