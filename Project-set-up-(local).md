@@ -39,3 +39,4 @@ The sample project uses [Scala](http://scala-lang.org/) as its programming langu
 
 # Problem solving
 * In case of weird SBT build issues, deleting the local Ivy cache (~/.ivy2/cache) might help (did for me)
+* If you happen to have the Hadoop environment set up, then the file names and parameters refer to the Hadoop hdfs:// file system by default. In order to access the local file system, you need to use the absolute path with file://, e.g., file://$PWD/src/test/resources/localweather.16786.4.0.gz
