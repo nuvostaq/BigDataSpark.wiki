@@ -19,7 +19,7 @@ The sample project uses [Scala](http://scala-lang.org/) as its programming langu
     * The line with ```assemblyOption in assembly := ...```is there to exclude Scala JARs from the assembly as they are provided by Spark
 * Debugging (provided by log4j) level can be set in ```$SPARKHOME/conf/log4j.properties``` (```log4j.properties.template``` can be used as the starting point)
     * ```log4j.rootCategory=INFO, console``` controls the log level (```WARN, INFO, DEBUG```are valid log levels)
-
+* Sample data is stored in ```src/test/resources/```
 # Running the initial sample
 * Switch to the branch "p2-initial"
 * Build the application with `sbt assembly`
