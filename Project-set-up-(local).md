@@ -20,6 +20,7 @@ The sample project uses [Scala](http://scala-lang.org/) as its programming langu
 * Debugging (provided by log4j) level can be set in ```$SPARKHOME/conf/log4j.properties``` (```log4j.properties.template``` can be used as the starting point)
     * ```log4j.rootCategory=INFO, console``` controls the log level (```WARN, INFO, DEBUG```are valid log levels)
 * Sample data is stored in ```src/test/resources/```
+    * Note that the file names contain the "Epoch day" (the number of calendar days since the Unix epoch) on which the file was created. Weather data is read on the following day, hence the epoch day is greater by one. 
 
 # Running the initial sample
 * Switch to the branch "p2-initial"
