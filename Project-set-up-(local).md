@@ -23,7 +23,7 @@ The sample project uses [Scala](http://scala-lang.org/) as its programming langu
     * Note that the file names contain the "Epoch day" (the number of calendar days since the Unix epoch) on which the file was created. Weather data is read on the following day, hence the epoch day is greater by one. And since the bus routes don't change that often, its epoch day is also different.
 
 # Running the initial sample
-* Switch to the branch "p2-initial"
+* Switch to the branch ```p2-initial```
 * Build the application with `sbt assembly`
 * Run the application with
 ```$SPARKHOME/bin/spark-submit --class com.nuvostaq.bigdataspark.BusDataDriver target/scala-2.10/BigDataSpark-assembly-0.1.0.jar src/test/resources/BusRoute.16784.21.5.gz src/test/resources/localweather.16786.4.0.gz src/test/resources/BusActivity.16785.8.0.gz /tmp/sparkout```
@@ -36,3 +36,6 @@ The sample project uses [Scala](http://scala-lang.org/) as its programming langu
 # bus activity entries = 115
 ```
 * The results will be stored in ```/tmp/sparkout.buses/``` (and ```**/sparkout.routes/ and **/sparkout.weather/```) as part-*
+
+# Problem solving
+* In case of weird SBT build issues, deleting the local Ivy cache (~/.ivy2/cache) might help (did for me)
